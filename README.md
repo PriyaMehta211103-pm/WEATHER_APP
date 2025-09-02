@@ -22,7 +22,7 @@ It combines **real-time data, predictive rain analysis, and interactive charts**
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
+git clone https://github.com/PriyaMehta211103-pm/WEATHER_APP.git
 cd <repo-name>
   
 
